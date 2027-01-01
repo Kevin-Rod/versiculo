@@ -3179,7 +3179,7 @@ function verFig(f){pac={f,ver:true};vai('pacote');limpaPalco();$('env').hidden=t
 let toque=[0,0];$('ganhou').addEventListener('pointerdown',e=>toque=[e.clientX,e.clientY]);
 $('ganhou').addEventListener('click',e=>{const f=pac&&(pac.f||(pac.l.find(x=>x.ok&&$('ganhou').querySelector('b')?.textContent===x.f.nome)||{}).f);if(f&&f.c===2&&$('conto').textContent&&Math.hypot(e.clientX-toque[0],e.clientY-toque[1])<10){daVida(f);[74,81,86].forEach((n,k)=>sino(n,k*.07,.1,1.4));treme(10);solta(e.clientX,e.clientY,24,.9)}});
 // endereço da política de privacidade: trocar só aqui
-const PRIVACIDADE='';
+const PRIVACIDADE='https://kevin-rod.github.io/versiculo/privacidade.html';
 if(PRIVACIDADE){$('privacidade').href=PRIVACIDADE;$('privacidade').hidden=false}
 // a figurinha inclina com o dedo
 $('ganhou').addEventListener('pointermove',e=>{const c=$('ganhou').querySelector('.gira');if(!c||!$('conto').textContent)return;const r=$('ganhou').getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*34}deg) rotateX(${-y*26}deg)`;c.style.setProperty('--hx',50+x*90+'%')});
